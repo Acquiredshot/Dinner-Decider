@@ -1,0 +1,31 @@
+{
+  "favorites": [
+    {
+      "id": 4,
+      "name": "Salmon with Roasted Vegetables",
+      "cuisine": "Seafood",
+      "difficulty": "Medium",
+      "prep_time": "15 minutes",
+      "cook_time": "25 minutes",
+      "servings": 4,
+      "ingredients": [
+        "4 salmon fillets (6 oz each)",
+        "2 cups broccoli florets",
+        "2 cups Brussels sprouts, halved",
+        "3 tbsp olive oil",
+        "2 cloves garlic, minced",
+        "Juice of 1 lemon",
+        "Salt and pepper to taste",
+        "Fresh dill (optional)"
+      ],
+      "instructions": [
+        "Preheat oven to 400\u00b0F.",
+        "Toss vegetables with 2 tbsp olive oil, garlic, salt, and pepper. Spread on baking sheet.",
+        "Roast vegetables for 15 minutes.",
+        "Place salmon on sheet with vegetables, drizzle with remaining oil and lemon juice.",
+        "Season with salt, pepper, and dill.",
+        "Roast everything together for 10-12 minutes until salmon flakes easily."
+      ]
+    }
+  ]
+}

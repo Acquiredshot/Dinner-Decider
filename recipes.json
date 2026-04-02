@@ -1,0 +1,140 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Carbonara",
+      "cuisine": "Italian",
+      "difficulty": "Easy",
+      "prep_time": "10 minutes",
+      "cook_time": "20 minutes",
+      "servings": 4,
+      "ingredients": [
+        "1 lb spaghetti",
+        "6 oz bacon or pancetta, diced",
+        "4 large eggs",
+        "1 cup Pecorino Romano cheese, grated",
+        "Salt and black pepper to taste",
+        "Fresh parsley (optional)"
+      ],
+      "instructions": [
+        "Cook spaghetti in salted boiling water until al dente, about 9-12 minutes. Reserve 1 cup pasta water.",
+        "While pasta cooks, fry bacon until crispy. Remove and set aside.",
+        "In a bowl, whisk together eggs, cheese, and black pepper.",
+        "Drain pasta and add to bacon pan (off heat). Mix quickly.",
+        "Add egg mixture, stirring constantly, adding pasta water as needed for creaminess.",
+        "Serve immediately with extra cheese and bacon bits."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Chicken Stir-Fry",
+      "cuisine": "Asian",
+      "difficulty": "Easy",
+      "prep_time": "15 minutes",
+      "cook_time": "15 minutes",
+      "servings": 4,
+      "ingredients": [
+        "1.5 lbs chicken breast, sliced thin",
+        "2 cups broccoli florets",
+        "1 red bell pepper, sliced",
+        "1 onion, sliced",
+        "3 cloves garlic, minced",
+        "3 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "1 tbsp cornstarch",
+        "2 tbsp vegetable oil"
+      ],
+      "instructions": [
+        "Toss chicken with cornstarch and half the soy sauce.",
+        "Heat oil in a wok or large skillet over high heat.",
+        "Add chicken and cook until golden, about 5-7 minutes. Remove and set aside.",
+        "Add remaining oil, then vegetables and garlic. Cook for 5 minutes, stirring frequently.",
+        "Return chicken to pan, add remaining soy sauce and sesame oil.",
+        "Toss everything together for 2 minutes and serve over rice."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Beef Tacos",
+      "cuisine": "Mexican",
+      "difficulty": "Easy",
+      "prep_time": "10 minutes",
+      "cook_time": "15 minutes",
+      "servings": 4,
+      "ingredients": [
+        "1 lb ground beef",
+        "8 taco shells or tortillas",
+        "1 packet taco seasoning",
+        "1 cup shredded lettuce",
+        "1 cup diced tomatoes",
+        "1 cup shredded cheddar cheese",
+        "1/2 cup sour cream",
+        "Salsa to taste"
+      ],
+      "instructions": [
+        "Brown ground beef in a skillet over medium-high heat, breaking it apart as it cooks.",
+        "Drain excess fat and stir in taco seasoning with 1/4 cup water.",
+        "Simmer for 5 minutes until thickened.",
+        "Warm taco shells according to package directions.",
+        "Set up a taco bar with meat, lettuce, tomatoes, cheese, sour cream, and salsa.",
+        "Let everyone assemble their own tacos."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Salmon with Roasted Vegetables",
+      "cuisine": "Seafood",
+      "difficulty": "Medium",
+      "prep_time": "15 minutes",
+      "cook_time": "25 minutes",
+      "servings": 4,
+      "ingredients": [
+        "4 salmon fillets (6 oz each)",
+        "2 cups broccoli florets",
+        "2 cups Brussels sprouts, halved",
+        "3 tbsp olive oil",
+        "2 cloves garlic, minced",
+        "Juice of 1 lemon",
+        "Salt and pepper to taste",
+        "Fresh dill (optional)"
+      ],
+      "instructions": [
+        "Preheat oven to 400°F.",
+        "Toss vegetables with 2 tbsp olive oil, garlic, salt, and pepper. Spread on baking sheet.",
+        "Roast vegetables for 15 minutes.",
+        "Place salmon on sheet with vegetables, drizzle with remaining oil and lemon juice.",
+        "Season with salt, pepper, and dill.",
+        "Roast everything together for 10-12 minutes until salmon flakes easily."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Vegetable Curry",
+      "cuisine": "Indian",
+      "difficulty": "Medium",
+      "prep_time": "20 minutes",
+      "cook_time": "30 minutes",
+      "servings": 4,
+      "ingredients": [
+        "2 tbsp coconut oil",
+        "1 onion, diced",
+        "3 cloves garlic, minced",
+        "1 tbsp ginger, minced",
+        "2 tbsp curry powder",
+        "1 can (14 oz) coconut milk",
+        "2 cups potatoes, cubed",
+        "2 cups spinach",
+        "1 can chickpeas, drained",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Heat oil in a large pot. Sauté onion, garlic, and ginger for 3 minutes.",
+        "Stir in curry powder and cook for 1 minute until fragrant.",
+        "Add coconut milk and potatoes. Bring to boil, then simmer for 15 minutes.",
+        "Add chickpeas and spinach, cook for 5 more minutes until spinach wilts.",
+        "Season with salt to taste.",
+        "Serve over rice or with naan bread."
+      ]
+    }
+  ]
+}
